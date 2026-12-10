@@ -3,7 +3,7 @@
  "package": "rcslice",
  "version": "1.0.0",
  "title": "مكتبة rcslice للغة APL",
- "description": "مكتبة rcslice للغة APL. كلمات عربية للغة APL تلف حزمة rcslice.",
+ "description": "تقطيع القوائم بفهارس شاملة بأسماء عربية: التحليل والحدود.",
  "entry": "rcslice_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
